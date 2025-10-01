@@ -1,0 +1,40 @@
+*{
+    font-family:'Times New Roman';
+}
+
+body{
+    background-image:url("pspschool.jpg");
+    background:size;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+}
+
+
+h1{text-transform:uppercase;
+    text-decoration: underline;
+    color:rgb(39, 35, 152);
+}
+
+h2{ text-transform:uppercase;
+    text-decoration: underline;
+    color: rgb(49, 43, 226);
+}
+
+th{ text-decoration: underline;
+    text-transform: uppercase;
+    color: blue;
+}
+td{
+    color: rgb(19, 95, 128);
+}
+
+h3{
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: rgb(29, 25, 150);
+}
+
+p{ color: rgb(98, 15, 15);
+    text-align: left;
+}
